@@ -3,3 +3,6 @@
 *.eps
 *.pdf
 .ipynb_checkpoints/
+*.root
+*.pt
+
